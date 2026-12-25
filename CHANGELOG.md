@@ -62,7 +62,7 @@ D-PAT-15 "Move initI18n out of frontend-devtools so it is dev-only".
 ## [1.0.0] — 2026-07-12
 
 Initial release. Extracted as the shared i18n runtime for the dloizides RN / RN-web apps, first
-consumed by the PROOViD AML v2 console (which needed parity with the v1 console's 5 locales).
+consumed by an AML v2 console (which needed parity with the v1 console's 5 locales).
 
 ### Added
 
